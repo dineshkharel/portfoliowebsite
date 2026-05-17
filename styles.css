@@ -1,12 +1,13 @@
 :root {
-    --primary-color: #2563eb;
-    --secondary-color: #1e293b;
-    --accent-color: #f59e0b;
-    --text-dark: #1f2937;
-    --text-light: #6b7280;
-    --bg-light: #f9fafb;
+    --primary-color: #102a43;
+    --secondary-color: #1b3d5c;
+    --accent-color: #d4af37;
+    --accent-strong: #b08b2b;
+    --text-dark: #102a43;
+    --text-light: #5e7280;
+    --bg-light: #f1f5f9;
     --bg-white: #ffffff;
-    --border-color: #e5e7eb;
+    --border-color: #cbd5e1;
 }
 
 * {
@@ -45,9 +46,29 @@ body {
 }
 
 .logo {
-    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
     font-weight: 700;
     color: var(--primary-color);
+}
+
+.logo-photo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--accent-color);
+}
+
+.logo-text {
+    display: none;
+    font-size: 1.25rem;
+    color: var(--primary-color);
+}
+
+.logo.no-photo .logo-text {
+    display: inline-block;
 }
 
 .nav-links {
@@ -123,9 +144,9 @@ body {
 }
 
 .btn-primary:hover {
-    background-color: #d97706;
+    background-color: var(--accent-strong);
     transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+    box-shadow: 0 4px 12px rgba(176, 139, 43, 0.25);
 }
 
 .btn-secondary {
@@ -261,7 +282,7 @@ body {
 }
 
 .project-tag {
-    background-color: var(--primary-color);
+    background-color: var(--accent-strong);
     color: var(--bg-white);
     padding: 0.25rem 0.75rem;
     border-radius: 2rem;
@@ -291,7 +312,7 @@ body {
 }
 
 .project-links a:hover {
-    background-color: var(--secondary-color);
+    background-color: var(--accent-strong);
 }
 
 /* Contact Section */
@@ -332,8 +353,8 @@ body {
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
-    border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
 }
 
 .contact-info h3 {
@@ -362,9 +383,10 @@ body {
 }
 
 .social-links a:hover {
-    background-color: var(--primary-color);
+    background-color: var(--accent-strong);
     color: var(--bg-white);
     transform: translateX(5px);
+    box-shadow: 0 8px 18px rgba(176, 139, 43, 0.15);
 }
 
 .social-links i {
